@@ -1,3 +1,3 @@
 Welcome to the nose2 wiki!
 
-* [Plugins](Plugins) that work with nose2
+* [Plugins](wiki/Plugins) that work with nose2
